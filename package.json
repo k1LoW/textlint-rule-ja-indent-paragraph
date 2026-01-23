@@ -1,0 +1,44 @@
+{
+    "name": "@k1low/textlint-rule-ja-indent-paragraph",
+    "version": "0.1.0",
+    "description": "textlint rule to check paragraph indentation for Japanese text",
+    "keywords": [
+        "textlint",
+        "textlint-rule",
+        "japanese",
+        "paragraph",
+        "indent"
+    ],
+    "author": "k1LoW",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/k1LoW/textlint-rule-ja-indent-paragraph.git"
+    },
+    "main": "lib/index.js",
+    "types": "lib/index.d.ts",
+    "files": [
+        "lib/",
+        "src/"
+    ],
+    "scripts": {
+        "build": "textlint-scripts build",
+        "test": "textlint-scripts test",
+        "watch": "textlint-scripts build --watch",
+        "prepublishOnly": "pnpm run build",
+        "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\""
+    },
+    "devDependencies": {
+        "@textlint/ast-node-types": "^15.5.1",
+        "@textlint/types": "^14.0.0",
+        "@types/node": "^22.0.0",
+        "prettier": "^3.0.0",
+        "textlint-scripts": "^14.0.0",
+        "textlint-tester": "^14.0.0",
+        "ts-node": "^10.9.0",
+        "typescript": "^5.0.0"
+    },
+    "dependencies": {
+        "textlint-rule-helper": "^2.3.0"
+    }
+}
