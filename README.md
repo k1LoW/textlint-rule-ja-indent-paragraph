@@ -29,7 +29,7 @@ Via `.textlintrc`:
             "indentChar": "　",
             "indentSize": 1,
             "allowedStartChars": ["「", "『", "【", "〈", "《", "（", "(", "\"", "'", "―", "…"],
-            "ignoreNodeTypes": ["BlockQuote", "Link", "Code", "Header"],
+            "ignoreNodeTypes": ["BlockQuote", "Link", "Code", "Header", "ListItem"],
             "checkEachLine": false
         }
     }
@@ -64,7 +64,7 @@ Via `.textlintrc`:
 これらのノード内の段落はチェックされません。
 
 - **Type**: `string[]`
-- **Default**: `["BlockQuote", "Link", "Code", "Header"]`
+- **Default**: `["BlockQuote", "Link", "Code", "Header", "ListItem"]`
 
 ### `checkEachLine`
 
