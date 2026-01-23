@@ -1,6 +1,6 @@
 {
     "name": "@k1low/textlint-rule-ja-indent-paragraph",
-    "version": "0.1.0",
+    "version": "0.0.1",
     "description": "textlint rule to check paragraph indentation for Japanese text",
     "keywords": [
         "textlint",
