@@ -20,7 +20,7 @@ export interface Options {
     allowedStartChars?: string[];
     /**
      * Node types to ignore
-     * @default ["BlockQuote", "Link", "Code", "Header"]
+     * @default ["BlockQuote", "Link", "Code", "Header", "ListItem"]
      */
     ignoreNodeTypes?: string[];
     /**
@@ -34,7 +34,7 @@ const DEFAULT_OPTIONS: Required<Options> = {
     indentChar: "　", // Full-width space
     indentSize: 1,
     allowedStartChars: ["「", "『", "【", "〈", "《", "（", "(", '"', "'", "―", "…"],
-    ignoreNodeTypes: ["BlockQuote", "Link", "Code", "Header"],
+    ignoreNodeTypes: ["BlockQuote", "Link", "Code", "Header", "ListItem"],
     checkEachLine: false,
 };
 

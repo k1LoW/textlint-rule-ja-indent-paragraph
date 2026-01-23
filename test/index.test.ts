@@ -63,6 +63,13 @@ tester.run("ja-indent-paragraph", rule, {
         {
             text: "# これは見出しです",
         },
+        // List items (should be ignored)
+        {
+            text: "- これはリストです",
+        },
+        {
+            text: "1. これは番号付きリストです",
+        },
         // Custom indent character
         {
             text: "    これはカスタム字下げです。",
